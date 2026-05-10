@@ -1,0 +1,129 @@
+[gd_scene format=3 uid="uid://lsh0tqoh26d8"]
+
+[ext_resource type="PackedScene" path="res://Player.tscn" id="1_player"]
+
+[sub_resource type="RectangleShape2D" id="WallShape_top"]
+size = Vector2(640, 20)
+
+[sub_resource type="RectangleShape2D" id="WallShape_bottom"]
+size = Vector2(640, 20)
+
+[sub_resource type="RectangleShape2D" id="WallShape_left"]
+size = Vector2(20, 360)
+
+[sub_resource type="RectangleShape2D" id="WallShape_right"]
+size = Vector2(20, 360)
+
+[node name="World" type="Node2D" unique_id=321336950]
+
+[node name="Background" type="ColorRect" parent="." unique_id=1421612273]
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0.25, 0.55, 0.25, 1)
+
+[node name="Decorations" type="Node2D" parent="." unique_id=178337361]
+
+[node name="PathH" type="ColorRect" parent="Decorations" unique_id=2066253627]
+offset_top = 155.0
+offset_right = 640.0
+offset_bottom = 205.0
+color = Color(0.6, 0.5, 0.35, 1)
+
+[node name="PathV" type="ColorRect" parent="Decorations" unique_id=1956664385]
+offset_left = 295.0
+offset_right = 345.0
+offset_bottom = 360.0
+color = Color(0.6, 0.5, 0.35, 1)
+
+[node name="Pond" type="ColorRect" parent="Decorations" unique_id=1926113675]
+offset_left = 50.0
+offset_top = 50.0
+offset_right = 130.0
+offset_bottom = 120.0
+color = Color(0.2, 0.5, 0.8, 0.85)
+
+[node name="PondRim" type="ColorRect" parent="Decorations" unique_id=1413056019]
+offset_left = 46.0
+offset_top = 46.0
+offset_right = 134.0
+offset_bottom = 124.0
+color = Color(0.15, 0.35, 0.6, 0.5)
+
+[node name="GrassPatch1" type="ColorRect" parent="Decorations" unique_id=2120947118]
+offset_left = 400.0
+offset_top = 240.0
+offset_right = 500.0
+offset_bottom = 310.0
+color = Color(0.2, 0.6, 0.2, 1)
+
+[node name="GrassPatch2" type="ColorRect" parent="Decorations" unique_id=1451287165]
+offset_left = 160.0
+offset_top = 240.0
+offset_right = 240.0
+offset_bottom = 310.0
+color = Color(0.2, 0.6, 0.2, 1)
+
+[node name="WallsTop" type="StaticBody2D" parent="." unique_id=1214190884]
+position = Vector2(320, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallsTop" unique_id=591659535]
+shape = SubResource("WallShape_top")
+
+[node name="WallVisual" type="ColorRect" parent="WallsTop" unique_id=884236791]
+offset_left = -320.0
+offset_top = -12.0
+offset_right = 320.0
+offset_bottom = 12.0
+color = Color(0.35, 0.28, 0.2, 1)
+
+[node name="WallsBottom" type="StaticBody2D" parent="." unique_id=1413568721]
+position = Vector2(320, 362)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallsBottom" unique_id=673338683]
+shape = SubResource("WallShape_bottom")
+
+[node name="WallVisual" type="ColorRect" parent="WallsBottom" unique_id=613954719]
+offset_left = -320.0
+offset_top = -12.0
+offset_right = 320.0
+offset_bottom = 12.0
+color = Color(0.35, 0.28, 0.2, 1)
+
+[node name="WallsLeft" type="StaticBody2D" parent="." unique_id=964590711]
+position = Vector2(-2, 180)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallsLeft" unique_id=646210537]
+shape = SubResource("WallShape_left")
+
+[node name="WallVisual" type="ColorRect" parent="WallsLeft" unique_id=1451645106]
+offset_left = -12.0
+offset_top = -180.0
+offset_right = 12.0
+offset_bottom = 180.0
+color = Color(0.35, 0.28, 0.2, 1)
+
+[node name="WallsRight" type="StaticBody2D" parent="." unique_id=2143935830]
+position = Vector2(642, 180)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallsRight" unique_id=178736314]
+shape = SubResource("WallShape_right")
+
+[node name="WallVisual" type="ColorRect" parent="WallsRight" unique_id=1007586605]
+offset_left = -12.0
+offset_top = -180.0
+offset_right = 12.0
+offset_bottom = 180.0
+color = Color(0.35, 0.28, 0.2, 1)
+
+[node name="Player" parent="." unique_id=442044665 instance=ExtResource("1_player")]
+position = Vector2(320, 180)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1243318315]
+
+[node name="Controls" type="Label" parent="UI" unique_id=1449445357]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 300.0
+offset_bottom = 80.0
+text = "WASD / Setas — Mover
+Shift — Correr"

@@ -1,0 +1,12 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1778431592
+icon.svg::CompressedTexture2D::367368013350850753::1778431478::1778431592::1::::<><><>0<>0<>492e10ea0160774c619431d0c450a2d8<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+Player.gd::GDScript::1561712720625334309::1778431514::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Player.tscn::PackedScene::-1::1778431520::0::1::::<><><>0<>0<><>::res://Player.gd<>res://assets/sprites/character_frames.tres
+README.md::TextFile::-1::1778431553::0::1::::<><><>0<>0<><>::
+World.tscn::PackedScene::-1::1778431536::0::1::::<><><>0<>0<><>::res://Player.tscn
+::res://assets/::1778431406
+::res://assets/sprites/::1778431503
+character.png::CompressedTexture2D::6178039290498182228::1778431459::1778431592::1::::<><><>0<>0<>69c2f8ad847dd9631b6d169c744e9da2<>res://.godot/imported/character.png-529a34c9bb84961fe0878b6df0db59b4.ctex::
+character_frames.tres::SpriteFrames::-1::1778431503::0::1::::<><><>0<>0<><>::res://assets/sprites/character.png
+tileset.png::CompressedTexture2D::1454548107415137150::1778431474::1778431592::1::::<><><>0<>0<>e5f228c06b26ee6421505fa61a254d20<>res://.godot/imported/tileset.png-b50fc1806457686cf91872f682d34a54.ctex::
